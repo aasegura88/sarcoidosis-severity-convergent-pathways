@@ -1,0 +1,1 @@
+patient_id	severity_class	age	sex	ethnicity	corticosteroids	ics	antibx	omic_microbiome	omic_metab_serum	omic_metab_stool	omic_scrna_pseudobulk	microbiome_sample_id	metab_serum_sample_id	metab_stool_sample_id	scrna_patient_id	notes

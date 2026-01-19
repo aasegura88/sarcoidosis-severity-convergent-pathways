@@ -1,0 +1,13 @@
+name: sarcoid-pathways
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - statsmodels
+  - pyyaml
+  # Optional metabolomics pathway tools (install via pip/conda if used)
+  # - mummichog

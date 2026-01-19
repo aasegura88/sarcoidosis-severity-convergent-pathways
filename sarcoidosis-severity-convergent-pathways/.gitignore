@@ -1,0 +1,45 @@
+# =============================
+# Data + outputs safety defaults
+# =============================
+# Raw inputs and patient-level derived files are gitignored by default.
+# Put shareable, aggregated outputs under results/public/.
+
+data/raw/
+data/processed/
+
+# Ignore all results, except results/public
+results/*
+!results/public/
+!results/public/**
+
+# =============================
+# R
+# =============================
+.Rhistory
+.RData
+.Rproj.user/
+.Rprofile
+.Renviron
+renv/library/
+renv/local/
+
+# =============================
+# Python
+# =============================
+__pycache__/
+*.pyc
+.venv/
+
+# =============================
+# Jupyter
+# =============================
+.ipynb_checkpoints/
+
+# =============================
+# OS
+# =============================
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

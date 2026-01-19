@@ -1,0 +1,16 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repo sanity checks
+        run: |
+          test -f README.md
+          test -f config/params.yaml
+          test -d code
+          echo "OK"

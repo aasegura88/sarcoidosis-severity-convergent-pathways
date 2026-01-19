@@ -1,0 +1,31 @@
+project:
+  seed: 42
+  pathway_ontology: MetaCyc
+outcome:
+  column: severity_class
+  positive_label: severe
+  positive_value: 1
+covariates:
+- Age
+- Sex
+- Ethnicity
+- Corticosteroids
+- ICS
+- Antibx
+inputs:
+  clinical_metadata: data/raw/clinical/meta0602ALL_with_severity_labels.csv
+  microbiome:
+    taxa_table: data/raw/microbiome/taxa_abundance.tsv
+    taxa_level: species
+    humann_pathabundance: data/raw/microbiome/humann/pathabundance.tsv
+    picrust2_pathways: data/raw/microbiome/picrust2/path_abun_unstrat.tsv
+  transcriptome:
+    pseudobulk_dir: data/raw/transcriptome/pseudobulk/
+    gene_id_type: SYMBOL
+  metabolomics:
+    serum_feature_table: data/raw/metabolomics/serum/feature_table.tsv
+    stool_feature_table: data/raw/metabolomics/stool/feature_table.tsv
+    annotation_table: data/raw/metabolomics/annotation.tsv
+outputs:
+  manifest: data/processed/master_sample_manifest.tsv
+  pathway_evidence_table: results/public/integration/pathway_evidence_table.tsv

@@ -1,0 +1,26 @@
+# Minimal R packages (install in your preferred way: renv/conda/system R)
+# core
+readr
+dplyr
+tidyr
+stringr
+yaml
+
+# stats
+limma
+edgeR
+DESeq2
+
+# enrichment
+fgsea
+msigdbr
+
+# microbiome (choose at least one)
+Maaslin2
+ALDEx2
+# ANCOMBC is Bioconductor: ANCOMBC
+
+# plotting
+ggplot2
+patchwork
+pheatmap
